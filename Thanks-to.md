@@ -1,0 +1,19 @@
+Mappers:
+- Acyl // *giveaway winner*
+- ScubDomino
+- deadcode
+- Heilia
+- Necho
+- Moecho
+- 1112
+- toybot
+- Dailycare
+- -[Pino]-
+
+Storyboarders:
+- PoNo // *helped with scriptslibrary usage*
+- Damnae // *for creating Storybrew*
+- Kawa // *amazing idea for mission 4.*
+
+CV:
+- Noffy // *for being such an amazing voice actor!*
