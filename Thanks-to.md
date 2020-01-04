@@ -18,3 +18,6 @@ Storyboarders:
 
 CV:
 - Noffy // *for being such an amazing voice actor!*
+
+Graphic:
+- ScubDomino // *making the map banner*
