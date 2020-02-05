@@ -1,3 +1,7 @@
+`This storyboard was developed and finished after 4+ months`
+
+`@above text ↑ last updated on @January 27th, 2020 (17:21)`
+
 # Map
 - [Feryquitous - Songs Compilation](https://osu.ppy.sh/beatmapsets/1080818#osu/2261145 "Feryquitous - Songs Compilation") (by Acyl)
 - Outro song: Kaname Shigeyoshi - The Rain Turned to Autumn Leaves
@@ -28,12 +32,12 @@ Each mapper had to choose an avatar from the image below in order for me to make
 
 1. Acyl
 2. ScubDomino ~~`CHANGED`~~
-3. deadcode `NONE`
+3. IOException `NONE`
 4. Heilia
 5. Necho
 6. `NONE`
 7. Moecho
-8. 1112
+8. Otosaka-Yu
 9. toybot
 10. Dailycare
 11. -[Pino]-
@@ -48,12 +52,12 @@ Each mapper had to choose an avatar from the image below in order for me to make
 - 02:08:263 - Acyl
 - 02:47:640 - ScubDomino
 - 03:40:447 - Dailycare
-- 04:15:230 - ~~deadcode~~ Moecho
+- 04:15:230 - ~~IOException~~ Moecho
 - 04:50:902 - Heilia
 - 05:39:381 - toybot
-- 06:27:314 - Necho *odds*  || 1112 *evens*
-- 07:13:357 - 1112 *odds*  || Necho *evens*
-- 07:58:193 - 1112 *odds*  || Necho *evens*
+- 06:27:314 - Necho *odds*  || Otosaka-Yu *evens*
+- 07:13:357 - Otosaka-Yu *odds*  || Necho *evens*
+- 07:58:193 - Otosaka-Yu *odds*  || Necho *evens*
 
 ------------
 
@@ -64,11 +68,11 @@ Each mapper had to choose an avatar from the image below in order for me to make
 2. Defeat aircraft
 3. Collect Items
 4. Slash the attacking boxes
-5. Popping balloons with arrows
+5. Pop balloons with arrows
 6. Collect Items
 7. Lyrics stuff
 8. Aircraft evading
-9. Necho vs. 1112
+9. Necho vs. Otosaka-Yu
 
 ------------
 
@@ -112,36 +116,37 @@ Programs used:
 - PNGGauntlet // *PNG images optimization*
 - Bulk Rename Utility // *bulk rename a group of files in a folder*
 - Sublime Text 3 // *used for .osb & .osu file text editor*
+- cooltext.com // *for generating the fight introduction text*
 
 Language:
 - C# // *the language used in Storybrew*
 
 # Thanks to
 Mappers:
-- Acyl // *giveaway winner*
-- ScubDomino
-- deadcode
-- Heilia
-- Necho
-- Moecho
-- 1112
-- toybot
-- Dailycare
-- -[Pino]-
+- Acyl [@acyl_osu](https://twitter.com/acyl_osu "@acyl_osu") // *giveaway winner*
+- ScubDomino [@ScubDominoes](https://twitter.com/ScubDominoes "@ScubDominoes")
+- IOException [@iosexception](https://twitter.com/iosexception "@iosexception")
+- Heilia [@Heilia3](https://twitter.com/Heilia3 "@Heilia3")
+- Necho [@sama4038](https://twitter.com/sama4038 "@sama4038")
+- Moecho [@moeriko_](https://twitter.com/moeriko_ "@moeriko_")
+- Otosaka-Yu [@1112deng](https://twitter.com/1112deng "@1112deng")
+- toybot [@toybot_](https://twitter.com/toybot_ "@toybot_")
+- Dailycare [@D4ilycare](https://twitter.com/D4ilycare "@D4ilycare")
+- -[Pino]- [@Pino_uwu](https://twitter.com/Pino_uwu "@Pino_uwu")
 
 Storyboarders:
-- PoNo // *helped with scriptslibrary usage + point system stuff*
-- Endaris // *helping me understand storyboard Triggers*
-- Damnae // *for creating Storybrew*
-- Kawa // *amazing idea for mission 4.*
+- PoNo [@Ponoyoshi](https://twitter.com/Ponoyoshi "@Ponoyoshi") // *helped with scriptslibrary usage + point system stuff* 
+- Endaris [@Endaris](https://osu.ppy.sh/users/392866 "@Endaris") // *helping me understand storyboard Triggers*
+- Damnae [@Damnae](https://osu.ppy.sh/users/989377 "@Damnae") // *for creating Storybrew*
+- Kawa [@Kawa](https://osu.ppy.sh/users/4588894 "@Kawa") // *amazing idea for mission 4.*
 
 CV:
-- Noffy (EN) // *for being a part of the sb as a voice actor!*
-- Reey (JP) // *for also being a part of the sb as a voice actor!*
-- Emilia // *for helping Reey translating to japanese*
+- Noffy (EN) [@NoffyNoffeh](https://twitter.com/NoffyNoffeh "@NoffyNoffeh") // *for being a part of the sb as a voice actor!*
+- Reey (JP) [@reiufw](https://twitter.com/reiufw "@reiufw") // *for also being a part of the sb as a voice actor!*
+- Emilia [@emilia0s](https://twitter.com/emilia0s "@emilia0s") // *for spicing up the manuscript & helping Reey translating the it to japanese*
 
-Graphic:
-- ScubDomino // *making the map banner*
+Graphics:
+- ScubDomino [@ScubDominoes](https://twitter.com/ScubDominoes "@ScubDominoes") // *making the map banner*
 
 # Socials
 Follow me on Twitter for updates and giveaway announcements [@tochiosu](https://twitter.com/TochiOsu "@tochiosu"), and join these osu! storyboarding discord servers to learn or get help on storyboading basics!
