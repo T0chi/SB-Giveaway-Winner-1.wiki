@@ -126,9 +126,9 @@ Here's a list of where the key notes are located at (timing):
 *私についてきてください！*
 
  
-*I have assembled a team of mappers for yo. . . . . . . . . . . . . . . . . . . . . . .*
+*I have assembled a team of mappers for yo . . . . . . . . . . . . . . . . . . . . . . .*
 
-*この譜面を終わらせるためにマッパー. . . . . . . . . . . . . . . . . . . . . . .*
+*この譜面を終わらせるためにマッパー . . . . . . . . . . . . . . . . . . . . . . .*
 
 
 - See the rest here: https://pastebin.com/QKDrg6Y4
